@@ -1,3 +1,4 @@
+![Картинка здохла](https://i.ibb.co/Yhr058d/photo-2020-10-13-22-34-18.jpg)
 ```
 User
 	Id - Guid
