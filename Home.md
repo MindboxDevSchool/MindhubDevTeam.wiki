@@ -13,7 +13,7 @@ License
 	
 Tracker
 	Id - Guid
-	OwnerId - Guid
+	UserId - Guid
 	CreationDate - DateTime
 	?? Customisations - ISet<Type>
 
