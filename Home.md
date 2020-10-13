@@ -15,7 +15,7 @@ Tracker
 	Id - Guid
 	OwnerId - Guid
 	CreationDate - DateTime
-	??Customisations - ISet<Type>
+	?? Customisations - ISet<Type>
 
 Event
 	Id - Guid
@@ -26,13 +26,13 @@ Event
 CustomEventData
 	EventId - Guid
 	
-	Photo
+	EventPhoto
 		Photo - byte[]
-	Scale
-		Scale - decimal
-	Rating
+	EventScale
+		Value - decimal
+	EventRating
 		Rating - int
-	Geotag
+	EventGeotag
 		Latitude - decimal
 		Longitude - decimal
 
