@@ -1,2 +1,1 @@
-Welcome to the MindhubDevTeam wiki!
-Кто прочитал хоум - тот скрам мастер
+There is no home here. We are homeless developers. Please give us some coffee.
